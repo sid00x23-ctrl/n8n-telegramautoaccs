@@ -34,5 +34,8 @@ echo "==> saving pm2 + autostart"
 pm2 save
 pm2 startup | tail -1 | bash || echo "run 'pm2 startup' manually if needed"
 
+echo "==> applying n8n patches"
+bash "$REPO_DIR/patch-n8n.sh"
+
 echo "==> done"
 pm2 list
