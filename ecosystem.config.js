@@ -49,6 +49,7 @@ module.exports = {
         N8N_VERSION_NOTIFICATIONS_ENABLED: 'false',
         N8N_TRUST_PROXY: 'true',
         N8N_PROXY_HOPS: '1',
+        N8N_CUSTOM_EXTENSIONS: '/home/anna/n8n-telegramautoaccs/n8n-nodes/dist',
         EXECUTIONS_DATA_PRUNE: 'true',
         EXECUTIONS_DATA_MAX_AGE: '168',
         EXECUTIONS_DATA_MAX_COUNT: '100',

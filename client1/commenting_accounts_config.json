@@ -1,0 +1,19 @@
+[
+  {
+    "account_id": "main",
+    "phone": "88803914392",
+    "tg_id": 5884012305,
+    "name": "MGAME | Монополия в Telegram",
+    "username": "mgameadmin",
+    "banned_until": null,
+    "typing_enabled": true,
+    "typing_min_seconds": 7.0,
+    "typing_max_seconds": 10.0,
+    "link_preview_disabled": false,
+    "spam_ban_auto": true,
+    "warmup_initiator": false,
+    "warmup_receiver": false,
+    "mailing_enabled": true,
+    "proxy": null
+  }
+]
